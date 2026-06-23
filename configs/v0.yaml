@@ -1,0 +1,15 @@
+paths:
+  raw_dir: data/raw/samples
+  parsed_output: data/parsed/docs.v0.jsonl
+  parse_errors: results/parse_errors.v0.jsonl
+  parse_quality: results/parse_quality.v0.json
+
+parsers:
+  markdown:
+    enabled: true
+  tika:
+    enabled: true
+    endpoint: http://127.0.0.1:9998
+
+parse_quality:
+  too_short_chars: 20

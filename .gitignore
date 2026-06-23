@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.pyc
+
+# Local/private corpus and generated artifacts.
+data/raw/
+data/parsed/
+data/chunks/
+data/embeddings/
+data/indexes/
+results/

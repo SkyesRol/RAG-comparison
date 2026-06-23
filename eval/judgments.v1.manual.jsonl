@@ -1,0 +1,50 @@
+{"query_id":"q_v1_001","query":"PC Server 集成与认证流程里，临时授权密钥怎么申请？","rank":1,"chunk_id":"doc_0002::fixed_512_overlap_80::c0007","manual_relevance":1,"notes":"部分相关，内容正确，但主要是示例请求，score 偏高。"}
+{"query_id":"q_v1_001","query":"PC Server 集成与认证流程里，临时授权密钥怎么申请？","rank":2,"chunk_id":"doc_0002::fixed_512_overlap_80::c0004","manual_relevance":2,"notes":"命中关键内容，但 512 字符截断导致上下文不完整。"}
+{"query_id":"q_v1_001","query":"PC Server 集成与认证流程里，临时授权密钥怎么申请？","rank":3,"chunk_id":"doc_0002::fixed_512_overlap_80::c0008","manual_relevance":1,"notes":"说明密钥接口返回的 data 就是密钥，以及密钥如何使用，有一定相关性。"}
+{"query_id":"q_v1_001","query":"PC Server 集成与认证流程里，临时授权密钥怎么申请？","rank":4,"chunk_id":"doc_0002::fixed_512_overlap_80::c0005","manual_relevance":2,"notes":"精准命中，属于 rank2 的后续部分，相关性很强，可算 gold hit。"}
+{"query_id":"q_v1_001","query":"PC Server 集成与认证流程里，临时授权密钥怎么申请？","rank":5,"chunk_id":"doc_0005::fixed_512_overlap_80::c0007","manual_relevance":2,"notes":"说明获取临时鉴权密钥要用的地址、方法和预期返回结果，相关性较强。"}
+{"query_id":"q_v1_001","query":"PC Server 集成与认证流程里，临时授权密钥怎么申请？","rank":6,"chunk_id":"doc_0002::fixed_512_overlap_80::c0001","manual_relevance":1,"notes":"属于申请流程的简介或前驱上下文，没有细讲如何申请。"}
+{"query_id":"q_v1_001","query":"PC Server 集成与认证流程里，临时授权密钥怎么申请？","rank":7,"chunk_id":"doc_0002::fixed_512_overlap_80::c0011","manual_relevance":0,"notes":"主要是如何使用密钥或模型接口，不属于如何获取密钥。"}
+{"query_id":"q_v1_001","query":"PC Server 集成与认证流程里，临时授权密钥怎么申请？","rank":8,"chunk_id":"doc_0002::fixed_512_overlap_80::c0012","manual_relevance":0,"notes":"主要是密钥使用或模型接口调用，不属于如何获取密钥。"}
+{"query_id":"q_v1_001","query":"PC Server 集成与认证流程里，临时授权密钥怎么申请？","rank":9,"chunk_id":"doc_0005::fixed_512_overlap_80::c0020","manual_relevance":1,"notes":"与密钥管理相关，但不是申请流程本身。"}
+{"query_id":"q_v1_001","query":"PC Server 集成与认证流程里，临时授权密钥怎么申请？","rank":10,"chunk_id":"doc_0002::fixed_512_overlap_80::c0009","manual_relevance":0,"notes":"属于密钥应用或模型接口信息，不是申请流程。"}
+{"query_id":"q_v1_002","query":"Tiiny 硬件有哪些连接状态？","rank":1,"chunk_id":"doc_0005::fixed_512_overlap_80::c0002","manual_relevance":1,"notes":"部分相关，是状态介绍的开头。"}
+{"query_id":"q_v1_002","query":"Tiiny 硬件有哪些连接状态？","rank":2,"chunk_id":"doc_0005::fixed_512_overlap_80::c0001","manual_relevance":0,"notes":"只命中文档标题，没有具体答案。"}
+{"query_id":"q_v1_002","query":"Tiiny 硬件有哪些连接状态？","rank":3,"chunk_id":"doc_0005::fixed_512_overlap_80::c0015","manual_relevance":0,"notes":"只命中小标题，对问题没有有效回答。"}
+{"query_id":"q_v1_002","query":"Tiiny 硬件有哪些连接状态？","rank":4,"chunk_id":"doc_0005::fixed_512_overlap_80::c0022","manual_relevance":1,"notes":"讲状态维护，提到已验证状态，但相关性不高。"}
+{"query_id":"q_v1_002","query":"Tiiny 硬件有哪些连接状态？","rank":5,"chunk_id":"doc_0005::fixed_512_overlap_80::c0003","manual_relevance":2,"notes":"完全命中问题答案，列出三种连接状态。"}
+{"query_id":"q_v1_002","query":"Tiiny 硬件有哪些连接状态？","rank":6,"chunk_id":"doc_0005::fixed_512_overlap_80::c0009","manual_relevance":0,"notes":"只命中模型管理接口标题。"}
+{"query_id":"q_v1_002","query":"Tiiny 硬件有哪些连接状态？","rank":7,"chunk_id":"doc_0005::fixed_512_overlap_80::c0018","manual_relevance":0,"notes":"只命中接口使用说明标题。"}
+{"query_id":"q_v1_002","query":"Tiiny 硬件有哪些连接状态？","rank":8,"chunk_id":"doc_0005::fixed_512_overlap_80::c0016","manual_relevance":0,"notes":"命中对话接口调用方法，相关性低。"}
+{"query_id":"q_v1_002","query":"Tiiny 硬件有哪些连接状态？","rank":9,"chunk_id":"doc_0005::fixed_512_overlap_80::c0005","manual_relevance":1,"notes":"命中状态、未验证等词，但只是鉴权流程标题部分。"}
+{"query_id":"q_v1_002","query":"Tiiny 硬件有哪些连接状态？","rank":10,"chunk_id":"doc_0005::fixed_512_overlap_80::c0004","manual_relevance":1,"notes":"命中连接检测机制和状态转移，有一定相关性。"}
+{"query_id":"q_v1_003","query":"PC 和硬件的网络通讯里，USB 网络功能的核心是什么？","rank":1,"chunk_id":"doc_0003::fixed_512_overlap_80::c0001","manual_relevance":2,"notes":"正确命中，直接回答 USB 网络功能核心。"}
+{"query_id":"q_v1_003","query":"PC 和硬件的网络通讯里，USB 网络功能的核心是什么？","rank":2,"chunk_id":"doc_0003::fixed_512_overlap_80::c0002","manual_relevance":2,"notes":"解释 USB 网络功能核心应用，可作为 relevant chunk。"}
+{"query_id":"q_v1_003","query":"PC 和硬件的网络通讯里，USB 网络功能的核心是什么？","rank":3,"chunk_id":"doc_0003::fixed_512_overlap_80::c0003","manual_relevance":2,"notes":"解释 USB 网络功能相关实现，可作为 relevant chunk。"}
+{"query_id":"q_v1_003","query":"PC 和硬件的网络通讯里，USB 网络功能的核心是什么？","rank":4,"chunk_id":"doc_0003::fixed_512_overlap_80::c0004","manual_relevance":2,"notes":"仍属于 USB 网络功能相关实现，可作为 relevant chunk。"}
+{"query_id":"q_v1_003","query":"PC 和硬件的网络通讯里，USB 网络功能的核心是什么？","rank":5,"chunk_id":"doc_0003::fixed_512_overlap_80::c0005","manual_relevance":2,"notes":"仍属于 USB 网络功能相关实现，可作为 relevant chunk。"}
+{"query_id":"q_v1_003","query":"PC 和硬件的网络通讯里，USB 网络功能的核心是什么？","rank":6,"chunk_id":"doc_0003::fixed_512_overlap_80::c0009","manual_relevance":1,"notes":"属于后续相关内容，可作为补充上下文。"}
+{"query_id":"q_v1_003","query":"PC 和硬件的网络通讯里，USB 网络功能的核心是什么？","rank":7,"chunk_id":"doc_0003::fixed_512_overlap_80::c0010","manual_relevance":1,"notes":"属于后续总结或上下文补充。"}
+{"query_id":"q_v1_003","query":"PC 和硬件的网络通讯里，USB 网络功能的核心是什么？","rank":8,"chunk_id":"doc_0003::fixed_512_overlap_80::c0006","manual_relevance":1,"notes":"属于 PC 端配置与路由，和问题有上下文相关性。"}
+{"query_id":"q_v1_003","query":"PC 和硬件的网络通讯里，USB 网络功能的核心是什么？","rank":9,"chunk_id":"doc_0003::fixed_512_overlap_80::c0007","manual_relevance":1,"notes":"属于后续配置细节，可作为补充上下文。"}
+{"query_id":"q_v1_003","query":"PC 和硬件的网络通讯里，USB 网络功能的核心是什么？","rank":10,"chunk_id":"doc_0003::fixed_512_overlap_80::c0008","manual_relevance":1,"notes":"属于后续验证和路由逻辑内容，可作为补充上下文。"}
+{"query_id":"q_v1_004","query":"Front End Developer Resume 里提到了哪些 AI Agent 相关能力？","rank":1,"chunk_id":"doc_0001::fixed_512_overlap_80::c0002","manual_relevance":1,"notes":"大部分内容与 AI Agent 无关，但尾部和下一 chunk 截断处包含 Agent Loop 相关内容。"}
+{"query_id":"q_v1_004","query":"Front End Developer Resume 里提到了哪些 AI Agent 相关能力？","rank":2,"chunk_id":"doc_0001::fixed_512_overlap_80::c0003","manual_relevance":2,"notes":"最相关 chunk，包含 Agent Loop、ReAct、工具调用、Shell 权限、第三方 Agent Provider 等内容。"}
+{"query_id":"q_v1_004","query":"Front End Developer Resume 里提到了哪些 AI Agent 相关能力？","rank":3,"chunk_id":"doc_0001::fixed_512_overlap_80::c0004","manual_relevance":1,"notes":"AI 相关，但与 Agent 的关系不强。"}
+{"query_id":"q_v1_004","query":"Front End Developer Resume 里提到了哪些 AI Agent 相关能力？","rank":4,"chunk_id":"doc_0001::fixed_512_overlap_80::c0001","manual_relevance":2,"notes":"专业技能自我介绍，包含 AI 和 AI Agent 能力，相关性较高。"}
+{"query_id":"q_v1_004","query":"Front End Developer Resume 里提到了哪些 AI Agent 相关能力？","rank":5,"chunk_id":"doc_0001::fixed_512_overlap_80::c0005","manual_relevance":0,"notes":"多次出现 AI，但本质上和 Agent 没关系。"}
+{"query_id":"q_v1_004","query":"Front End Developer Resume 里提到了哪些 AI Agent 相关能力？","rank":6,"chunk_id":"doc_0007::fixed_512_overlap_80::c0105","manual_relevance":0,"notes":"不是 Front End Developer Resume 文档，虽然包含 MCP/AI Agent 相关内容，但不符合问题限定。"}
+{"query_id":"q_v1_004","query":"Front End Developer Resume 里提到了哪些 AI Agent 相关能力？","rank":7,"chunk_id":"doc_0001::fixed_512_overlap_80::c0006","manual_relevance":1,"notes":"相关性较低，但提到个人 AI 对话与 Agent 基础设施项目，排名可更高。"}
+{"query_id":"q_v1_004","query":"Front End Developer Resume 里提到了哪些 AI Agent 相关能力？","rank":8,"chunk_id":"doc_0001::fixed_512_overlap_80::c0007","manual_relevance":1,"notes":"是上一 chunk 的延伸，也包含 Agent 关键词。另发现 Tika 将“流式”解析为“流怯”。"}
+{"query_id":"q_v1_004","query":"Front End Developer Resume 里提到了哪些 AI Agent 相关能力？","rank":9,"chunk_id":"doc_0005::fixed_512_overlap_80::c0010","manual_relevance":0,"notes":"不属于提问文档，且与 AI Agent 无关。"}
+{"query_id":"q_v1_004","query":"Front End Developer Resume 里提到了哪些 AI Agent 相关能力？","rank":10,"chunk_id":"doc_0007::fixed_512_overlap_80::c0051","manual_relevance":0,"notes":"不属于提问文档，且与 AI Agent 无关。"}
+{"query_id":"q_v1_005","query":"RAG 项目笔记里，解析稳定后后续计划是什么？","rank":1,"chunk_id":"doc_0004::fixed_512_overlap_80::c0004","manual_relevance":2,"notes":"精准命中核心答案。"}
+{"query_id":"q_v1_005","query":"RAG 项目笔记里，解析稳定后后续计划是什么？","rank":2,"chunk_id":"doc_0004::fixed_512_overlap_80::c0001","manual_relevance":0,"notes":"命中相关文档标题，有上下文关系，但和问题答案无关。"}
+{"query_id":"q_v1_005","query":"RAG 项目笔记里，解析稳定后后续计划是什么？","rank":3,"chunk_id":"doc_0004::fixed_512_overlap_80::c0002","manual_relevance":0,"notes":"命中相关文档内容，但和问题答案无关。"}
+{"query_id":"q_v1_005","query":"RAG 项目笔记里，解析稳定后后续计划是什么？","rank":4,"chunk_id":"doc_0004::fixed_512_overlap_80::c0003","manual_relevance":0,"notes":"命中相关文档内容，但和问题答案无关。"}
+{"query_id":"q_v1_005","query":"RAG 项目笔记里，解析稳定后后续计划是什么？","rank":5,"chunk_id":"doc_0001::fixed_512_overlap_80::c0003","manual_relevance":0,"notes":"内容和问题无关。"}
+{"query_id":"q_v1_005","query":"RAG 项目笔记里，解析稳定后后续计划是什么？","rank":6,"chunk_id":"doc_0005::fixed_512_overlap_80::c0022","manual_relevance":0,"notes":"内容和问题无关。"}
+{"query_id":"q_v1_005","query":"RAG 项目笔记里，解析稳定后后续计划是什么？","rank":7,"chunk_id":"doc_0007::fixed_512_overlap_80::c0087","manual_relevance":0,"notes":"内容和问题无关。"}
+{"query_id":"q_v1_005","query":"RAG 项目笔记里，解析稳定后后续计划是什么？","rank":8,"chunk_id":"doc_0001::fixed_512_overlap_80::c0006","manual_relevance":0,"notes":"内容和问题无关。"}
+{"query_id":"q_v1_005","query":"RAG 项目笔记里，解析稳定后后续计划是什么？","rank":9,"chunk_id":"doc_0007::fixed_512_overlap_80::c0003","manual_relevance":0,"notes":"内容和问题无关。"}
+{"query_id":"q_v1_005","query":"RAG 项目笔记里，解析稳定后后续计划是什么？","rank":10,"chunk_id":"doc_0001::fixed_512_overlap_80::c0007","manual_relevance":0,"notes":"内容和问题无关。"}

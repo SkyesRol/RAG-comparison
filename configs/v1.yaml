@@ -1,0 +1,25 @@
+paths:
+  parsed_docs: data/parsed/docs.v0.jsonl
+  chunks_output: data/chunks/chunks.fixed_512_overlap_80.v1.jsonl
+  embeddings_output: data/embeddings/embeddings.bge_m3.v1.jsonl
+  vector_index_dir: data/indexes/vector_index.v1
+  query_file: eval/queries.v1.smoke.jsonl
+  retrieval_output: results/retrieval.v1.dense.jsonl
+  metrics_output: results/metrics.v1.dense.json
+
+chunking:
+  strategy: fixed_512_overlap_80
+  max_tokens: 512
+  overlap_tokens: 80
+  include_section_path: true
+
+embedding:
+  provider: bge_m3
+  model_name: BAAI/bge-m3
+  batch_size: 16
+  normalize_embeddings: true
+  allow_fallback: true
+
+retrieval:
+  backend: numpy
+  top_k: 10
